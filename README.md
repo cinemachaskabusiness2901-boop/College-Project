@@ -112,7 +112,7 @@ The platform uses a carefully crafted color palette optimized for educational en
 
 ##  Project Structure
 
-### Backend (Planned Architecture)
+### Frontend (Planned Architecture)
 ```
 frontend/
 ├── node_modules/
@@ -212,5 +212,3 @@ backend/
    - Screen reader compatibility
    - Keyboard navigation support
    - High contrast mode
-
-
