@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+**/node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+backend/.env
+frontend/.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+backend/*.log
+frontend/*.log
+
+# Build outputs
+dist/
+build/
+backend/dist/
+backend/build/
+frontend/build/
+frontend/dist/
+
+# Testing
+coverage/
+backend/coverage/
+frontend/coverage/
+.nyc_output/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Process files
+pids/
+*.pid
+*.pid.lock
+backend/pids/
+backend/*.pid
+backend/*.pid.lock
+
+# Package manager locks (uncomment if you don't want to commit them)
+# yarn.lock
+# pnpm-lock.yaml
